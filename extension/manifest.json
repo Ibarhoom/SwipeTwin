@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "SwipeTwin",
+  "version": "1.2.0",
+  "description": "قارن تبويبين مباشرة مع مزامنة التمرير. اضغط الأيقونة في كل تبويب.",
+  "permissions": [
+    "activeTab",
+    "scripting",
+    "tabCapture",
+    "storage",
+    "debugger"
+  ],
+  "action": {
+    "default_title": "SwipeTwin · اختر التبويب الأول"
+  },
+  "background": {
+    "service_worker": "worker.js"
+  },
+  "commands": {
+    "_execute_action": {
+      "suggested_key": {
+        "default": "Ctrl+Shift+9"
+      }
+    }
+  },
+  "author": "Ismail I. M. Barhoom & Ahmed Al Farra",
+  "version_name": "1.2.0-beta.1",
+  "icons": {
+    "16": "icons/16.png",
+    "32": "icons/32.png",
+    "48": "icons/48.png",
+    "128": "icons/128.png"
+  }
+}
